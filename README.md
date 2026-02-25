@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Novandri Sitinjak
 
-💻 **Data Enthusiast | Software Engineer   
+💻 **Data Enthusiast | Software Engineer**   
 
 I love exploring data and building projects that solve real problems — from machine learning and ai agent to full-stack systems. I’m always curious, always learning, and always ready to work on meaningful code.
 
